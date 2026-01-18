@@ -1,0 +1,14 @@
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\bin\Debug\net9.0\SingleLists.exe
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\bin\Debug\net9.0\SingleLists.deps.json
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\bin\Debug\net9.0\SingleLists.runtimeconfig.json
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\bin\Debug\net9.0\SingleLists.dll
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\bin\Debug\net9.0\SingleLists.pdb
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\obj\Debug\net9.0\SingleLists.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\obj\Debug\net9.0\SingleLists.AssemblyInfoInputs.cache
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\obj\Debug\net9.0\SingleLists.AssemblyInfo.cs
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\obj\Debug\net9.0\SingleLists.csproj.CoreCompileInputs.cache
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\obj\Debug\net9.0\SingleLists.dll
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\obj\Debug\net9.0\refint\SingleLists.dll
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\obj\Debug\net9.0\SingleLists.pdb
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\obj\Debug\net9.0\SingleLists.genruntimeconfig.cache
+C:\Users\Lana\Desktop\algoritmi\SingleLists\SingleLists\obj\Debug\net9.0\ref\SingleLists.dll

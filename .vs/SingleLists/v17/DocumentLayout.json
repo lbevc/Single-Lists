@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lana\\Desktop\\algoritmi\\SingleLists\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28FBBD41-1BA8-45E9-A2AA-B853FC444620}|SingleLists\\SingleLists.csproj|c:\\users\\lana\\desktop\\algoritmi\\singlelists\\singlelists\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28FBBD41-1BA8-45E9-A2AA-B853FC444620}|SingleLists\\SingleLists.csproj|solutionrelative:singlelists\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28FBBD41-1BA8-45E9-A2AA-B853FC444620}|SingleLists\\SingleLists.csproj|c:\\users\\lana\\desktop\\algoritmi\\singlelists\\singlelists\\genericlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28FBBD41-1BA8-45E9-A2AA-B853FC444620}|SingleLists\\SingleLists.csproj|solutionrelative:singlelists\\genericlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28FBBD41-1BA8-45E9-A2AA-B853FC444620}|SingleLists\\SingleLists.csproj|c:\\users\\lana\\desktop\\algoritmi\\singlelists\\singlelists\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28FBBD41-1BA8-45E9-A2AA-B853FC444620}|SingleLists\\SingleLists.csproj|solutionrelative:singlelists\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenericList.cs",
+              "DocumentMoniker": "C:\\Users\\Lana\\Desktop\\algoritmi\\SingleLists\\SingleLists\\GenericList.cs",
+              "RelativeDocumentMoniker": "SingleLists\\GenericList.cs",
+              "ToolTip": "C:\\Users\\Lana\\Desktop\\algoritmi\\SingleLists\\SingleLists\\GenericList.cs",
+              "RelativeToolTip": "SingleLists\\GenericList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T18:36:24.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Node.cs",
+              "DocumentMoniker": "C:\\Users\\Lana\\Desktop\\algoritmi\\SingleLists\\SingleLists\\Node.cs",
+              "RelativeDocumentMoniker": "SingleLists\\Node.cs",
+              "ToolTip": "C:\\Users\\Lana\\Desktop\\algoritmi\\SingleLists\\SingleLists\\Node.cs",
+              "RelativeToolTip": "SingleLists\\Node.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T18:33:59.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lana\\Desktop\\algoritmi\\SingleLists\\SingleLists\\Program.cs",
+              "RelativeDocumentMoniker": "SingleLists\\Program.cs",
+              "ToolTip": "C:\\Users\\Lana\\Desktop\\algoritmi\\SingleLists\\SingleLists\\Program.cs",
+              "RelativeToolTip": "SingleLists\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T18:33:41.496Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
